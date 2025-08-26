@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bioskop Online</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">🎬 Bioskop Online</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+       <ul class="navbar-nav ms-auto">
+  <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+  <li class="nav-item"><a class="nav-link" href="index.html#films">Film</a></li>
+  <li class="nav-item"><a class="nav-link" href="index.html#upcoming">Upcoming</a></li>
+  <li class="nav-item"><a class="nav-link" href="promo.html">Promo</a></li>
+  <li class="nav-item"><a class="nav-link" href="contact.html">Kontak</a></li>
+  <li class="nav-item">
+    <label class="switch">
+      <input type="checkbox" id="modeToggle">
+      <span class="slider round"></span>
+    </label>
+  </li>
+</ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Nikmati Pengalaman Nonton Terbaik!</h1>
+      <p class="lead">Pesan tiket film favoritmu dengan mudah & cepat 🚀</p>
+      <a href="#films" class="btn btn-warning btn-lg mt-3">Lihat Film</a>
+    </div>
+  </section>
+
+  <!-- Promo Running Text -->
+  <!-- Promo Running Text -->
+<div class="promo-bar">
+  <div class="promo-text">
+    🔥 Promo Spesial Hari Ini! | 🎬 Beli 2 Tiket Gratis 1 Popcorn 🍿 | 💳 Diskon 20% untuk Member | 🌟 Nikmati Film Favoritmu dengan Harga Hemat!
+  </div>
+</div>
+
+
+  <!-- Search Film -->
+  <div class="container py-4">
+    <input type="text" id="searchFilm" class="form-control" placeholder="🔎 Cari film...">
+  </div>
+
+  <!-- Film Sedang Tayang -->
+  <section class="container py-5" id="films">
+    <h2 class="text-center mb-4">🎥 Film Sedang Tayang</h2>
+    <div class="row g-4" id="filmList">
+
+      <!-- Film cards (lebih banyak sekarang) -->
+      <div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Avengers: Endgame" 
+       data-rating="⭐ 8.5/10" 
+       data-synopsis="Para Avengers bersatu untuk mengalahkan Thanos."
+       data-jadwal="12:00, 15:00, 18:00, 21:00">
+    <img src="https://i.pinimg.com/736x/1a/b0/eb/1ab0ebd675bafd5e64fbecc02553fc80.jpg" class="card-img-top" alt="Avengers">
+    <div class="card-body text-center"><h5 class="card-title">Avengers: Endgame</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="The Batman" 
+       data-rating="⭐ 8.0/10" 
+       data-synopsis="Batman menghadapi Riddler yang meneror Gotham City."
+       data-jadwal="11:00, 14:00, 17:00, 20:00">
+    <img src="https://i.pinimg.com/736x/55/d3/86/55d38696f80c7df44c33bb4142d0f707.jpg" class="card-img-top" alt="Batman">
+    <div class="card-body text-center"><h5 class="card-title">The Batman</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Spider-Man: No Way Home" 
+       data-rating="⭐ 8.4/10" 
+       data-synopsis="Spider-Man menghadapi musuh dari multiverse."
+       data-jadwal="10:30, 13:30, 16:30, 19:30">
+    <img src="https://i.pinimg.com/1200x/de/30/9f/de309fa9ff02687d011e03e7da90572f.jpg" class="card-img-top" alt="Spiderman">
+    <div class="card-body text-center"><h5 class="card-title">Spider-Man: No Way Home</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Doctor Strange: Multiverse of Madness" 
+       data-rating="⭐ 7.5/10" 
+       data-synopsis="Doctor Strange menghadapi kekacauan multiverse."
+       data-jadwal="12:30, 15:30, 18:30, 21:30">
+    <img src="https://i.pinimg.com/1200x/ef/18/4d/ef184d277513f96e0728ac9964388473.jpg" class="card-img-top" alt="Doctor Strange">
+    <div class="card-body text-center"><h5 class="card-title">Doctor Strange: MOM</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Black Panther: Wakanda Forever" 
+       data-rating="⭐ 7.9/10" 
+       data-synopsis="Wakanda menghadapi ancaman baru setelah kehilangan T'Challa."
+       data-jadwal="11:30, 14:30, 17:30, 20:30">
+    <img src="https://i.pinimg.com/1200x/c0/35/3b/c0353b3991f39e063f95f99c0b53192d.jpg" class="card-img-top" alt="Black Panther">
+    <div class="card-body text-center"><h5 class="card-title">Black Panther 2</h5></div>
+  </div>
+</div>
+
+<!-- Ganti yang duplikat Fast & Furious 9 -->
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Pengabdi Setan 2: Communion" 
+       data-rating="⭐ 7.6/10" 
+       data-synopsis="Sebuah keluarga kembali diteror oleh sosok misterius di rumah susun tua."
+       data-jadwal="13:00, 16:00, 19:00, 22:00">
+    <img src="https://i.pinimg.com/1200x/e7/1b/44/e71b44d95a840e66f47fc79a02540e62.jpg" class="card-img-top" alt="Pengabdi Setan 2">
+    <div class="card-body text-center"><h5 class="card-title">Pengabdi Setan 2</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Impetigore (Perempuan Tanah Jahanam)" 
+       data-rating="⭐ 7.2/10" 
+       data-synopsis="Seorang perempuan kembali ke desa asalnya yang penuh rahasia mengerikan."
+       data-jadwal="12:30, 15:30, 18:30, 21:30">
+    <img src="https://i.pinimg.com/736x/9d/68/1c/9d681c2f779a87e40ac711e2592d2c16.jpg" class="card-img-top" alt="Impetigore">
+    <div class="card-body text-center"><h5 class="card-title">The Conjuring</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="The Raid 2: Berandal" 
+       data-rating="⭐ 8.0/10" 
+       data-synopsis="Rama menyusup ke dunia mafia Jakarta setelah kejadian di The Raid pertama."
+       data-jadwal="14:00, 17:00, 20:00, 23:00">
+    <img src="https://i.pinimg.com/1200x/cb/fa/fd/cbfafd5c5d87a35a8462796bcc2d011d.jpg" class="card-img-top" alt="The Raid 2">
+    <div class="card-body text-center"><h5 class="card-title">The Raid 2</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Dilan 1990" 
+       data-rating="⭐ 7.3/10" 
+       data-synopsis="Kisah cinta remaja Dilan dan Milea di Bandung tahun 1990-an."
+       data-jadwal="10:00, 13:00, 16:00, 19:00">
+    <img src="https://i.pinimg.com/736x/31/53/a0/3153a081c6a6c6bd8a4d64c49c2e94e2.jpg" class="card-img-top" alt="Dilan 1990">
+    <div class="card-body text-center"><h5 class="card-title">Dilan 1990</h5></div>
+  </div>
+</div>
+
+<div class="col-md-4">
+  <div class="card film-card h-100" data-bs-toggle="modal" data-bs-target="#filmModal"
+       data-title="Habibie & Ainun" 
+       data-rating="⭐ 7.9/10" 
+       data-synopsis="Kisah cinta sejati Presiden ketiga RI, BJ Habibie, dengan istrinya Ainun."
+       data-jadwal="11:00, 14:00, 17:00, 20:00">
+    <img src="https://i.pinimg.com/736x/27/87/57/2787570278a073a43359fb46ae07c644.jpg" class="card-img-top" alt="Habibie & Ainun">
+    <div class="card-body text-center"><h5 class="card-title">Habibie & Ainun</h5></div>
+  </div>
+</div>
+
+
+  </section>
+
+  <!-- Film Upcoming -->
+ <section class="container py-5" id="upcoming">
+  <h2 class="text-center mb-4">🚀 Coming Soon</h2>
+  <div class="row g-4">
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/736x/7b/15/8b/7b158bdd2b9d51b4cbba793220561ba2.jpg" class="card-img-top" alt="Avatar 2">
+        <div class="card-body text-center">
+          <h6>Avatar: The Way of Water</h6>
+          <span class="badge bg-secondary">Release: Des 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/1200x/11/6b/96/116b96eceac3b0b3e154bbb1b7818603.jpg" class="card-img-top" alt="Thor">
+        <div class="card-body text-center">
+          <h6>Thor: Love and Thunder</h6>
+          <span class="badge bg-secondary">Release: Nov 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/736x/cf/8d/41/cf8d4151a8bc1c53c373150ab10f053c.jpg" class="card-img-top" alt="Superman Legacy">
+        <div class="card-body text-center">
+          <h6>Superman Legacy</h6>
+          <span class="badge bg-secondary">Release: Jan 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/736x/72/5b/7a/725b7a93f12808bc2e9497f45f0d6421.jpg" class="card-img-top" alt="World War Hulk">
+        <div class="card-body text-center">
+          <h6>World War Hulk</h6>
+          <span class="badge bg-secondary">Release: Mid 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tambahan Coming Soon Film Indonesia & Luar Negeri -->
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/1200x/c9/09/e2/c909e21f9204adec78c6aad4a68cd222.jpg" class="card-img-top" alt="Gundala">
+        <div class="card-body text-center">
+          <h6>Gundala 2</h6>
+          <span class="badge bg-secondary">Release: 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/1200x/37/17/38/371738af50f7ed075aebcb19fcd92477.jpg" class="card-img-top" alt="Sri Asih">
+        <div class="card-body text-center">
+          <h6>Sri Asih 2</h6>
+          <span class="badge bg-secondary">Release: 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/736x/1f/e7/18/1fe7184895c60a3d252919684e684a68.jpg" class="card-img-top" alt="Deadpool 3">
+        <div class="card-body text-center">
+          <h6>Deadpool & Wolverine</h6>
+          <span class="badge bg-secondary">Release: 2025</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card film-card upcoming">
+        <img src="https://i.pinimg.com/736x/e3/73/05/e37305ec57dbdfce4ff601c86531a343.jpg" class="card-img-top" alt="Inside Out 2">
+        <div class="card-body text-center">
+          <h6>Inside Out 2</h6>
+          <span class="badge bg-secondary">Release: 2025</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Modal Detail Film -->
+  <div class="modal fade" id="filmModal" tabindex="-1" aria-labelledby="filmModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-dark text-white">
+          <h5 class="modal-title" id="filmTitle"></h5>
+          <button type="button" class="btn-close bg-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p id="filmRating"></p>
+          <p id="filmSynopsis"></p>
+          <h6>🕒 Jadwal Tayang:</h6>
+          <p id="filmJadwal"></p>
+
+          <hr>
+          <h6>🎟️ Pilih Kursi</h6>
+          <div id="seatContainer" class="d-flex flex-column align-items-center"></div>
+          <p class="mt-3 fw-bold">Total: Rp <span id="totalPrice">0</span></p>
+
+          <h6 class="mt-4">💳 Metode Pembayaran</h6>
+          <select id="paymentMethod" class="form-select">
+            <option value="">-- Pilih Metode --</option>
+            <option>E-Wallet (OVO, GoPay, Dana)</option>
+            <option>Transfer Bank</option>
+            <option>Kartu Kredit</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-success" id="confirmBtn">Konfirmasi Pesanan</button>
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <p>© 2025 Bioskop Online | Made with ❤️ by Developer Fachri Nandra</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

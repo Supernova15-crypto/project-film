@@ -1,0 +1,527 @@
+/* Elegant Brown Theme - Bioskop Online */
+:root {
+  --primary-brown: #8B4513;
+  --secondary-tan: #D2B48C;
+  --accent-peru: #CD853F;
+  --light-wheat: #F5DEB3;
+  --dark-brown: #654321;
+  --gold-accent: #D4AF37;
+}
+
+/* Font System */
+body {
+  background: linear-gradient(135deg, #F9F5EB 0%, #F5DEB3 100%);
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Heading Styles */
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4,
+.navbar-brand,
+.modal-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+/* Special Elements */
+.hero h1,
+.hero p,
+.navbar-nav .nav-link,
+.btn,
+.film-card .card-title,
+.film-card.upcoming h6 {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section Typography */
+.hero h1 {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.hero p {
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+/* Enhanced Navigation */
+.navbar {
+  background: linear-gradient(135deg, var(--primary-brown) 0%, var(--dark-brown) 100%) !important;
+  box-shadow: 0 4px 20px rgba(139, 69, 19, 0.3);
+  border-bottom: 3px solid var(--gold-accent);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--light-wheat) !important;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.navbar-nav .nav-link {
+  color: var(--light-wheat) !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  margin: 0 0.2rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  background: var(--gold-accent);
+  color: var(--dark-brown) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+}
+
+/* Enhanced Hero Section */
+.hero {
+  height: 70vh;
+  background: linear-gradient(rgba(139, 69, 19, 0.7), rgba(101, 67, 33, 0.8)), 
+              url("https://source.unsplash.com/1920x800/?cinema,theater") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  margin-bottom: 1rem;
+  color: var(--light-wheat);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--light-wheat);
+  margin-bottom: 2rem;
+}
+
+.hero .btn {
+  background: linear-gradient(135deg, var(--gold-accent) 0%, #FFD700 100%);
+  border: none;
+  padding: 1rem 2.5rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  color: var(--dark-brown);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+  transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
+}
+
+/* Promo Running Text */
+marquee {
+  background: linear-gradient(135deg, var(--accent-peru) 0%, var(--primary-brown) 100%);
+  color: var(--light-wheat);
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 1rem 0;
+  border-bottom: 2px solid var(--gold-accent);
+}
+
+/* Search Film */
+#searchFilm {
+  border: 2px solid var(--secondary-tan);
+  border-radius: 25px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 15px rgba(139, 69, 19, 0.1);
+}
+
+#searchFilm:focus {
+  border-color: var(--gold-accent);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+  outline: none;
+}
+
+/* Film Cards */
+.film-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 15px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 8px 25px rgba(139, 69, 19, 0.15);
+  background: white;
+}
+
+.film-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(139, 69, 19, 0.25);
+}
+
+.film-card .card-img-top {
+  height: 350px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.film-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.film-card .card-body {
+  background: linear-gradient(135deg, var(--light-wheat) 0%, white 100%);
+  border-top: 2px solid var(--secondary-tan);
+}
+
+.film-card .card-title {
+  color: var(--dark-brown);
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Upcoming Films */
+.film-card.upcoming {
+  opacity: 0.9;
+}
+
+.film-card.upcoming .card-body {
+  background: linear-gradient(135deg, #E8E8E8 0%, #F0F0F0 100%);
+}
+
+.film-card.upcoming .badge {
+  background: var(--accent-peru);
+  font-size: 0.8rem;
+}
+
+/* Modal Styling */
+.modal-content {
+  border-radius: 20px;
+  border: 3px solid var(--gold-accent);
+  overflow: hidden;
+}
+
+.modal-header {
+  background: linear-gradient(135deg, var(--primary-brown) 0%, var(--dark-brown) 100%);
+  color: var(--light-wheat);
+  border-bottom: 2px solid var(--gold-accent);
+}
+
+.modal-title {
+  font-weight: 700;
+}
+
+.btn-close {
+  background: var(--light-wheat);
+  border-radius: 50%;
+  padding: 0.5rem;
+}
+
+/* Seat Selection */
+.seat {
+  width: 40px;
+  height: 40px;
+  margin: 6px;
+  border-radius: 8px;
+  background: var(--secondary-tan);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--dark-brown);
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.seat:hover {
+  background: var(--accent-peru);
+  transform: scale(1.1);
+}
+
+.seat.selected {
+  background: var(--gold-accent) !important;
+  color: var(--dark-brown);
+  border-color: var(--dark-brown);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+}
+
+.seat.occupied {
+  background: #A52A2A !important;
+  color: white;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Payment Method */
+.form-select {
+  border: 2px solid var(--secondary-tan);
+  border-radius: 10px;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.form-select:focus {
+  border-color: var(--gold-accent);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+}
+
+/* Buttons */
+.btn-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 0.8rem 2rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(135deg, var(--dark-brown) 0%, var(--primary-brown) 100%);
+  color: var(--light-wheat);
+  border-top: 3px solid var(--gold-accent);
+  margin-top: 4rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero p {
+    font-size: 1.1rem;
+  }
+  
+  .film-card .card-img-top {
+    height: 300px;
+  }
+  
+  .seat {
+    width: 35px;
+    height: 35px;
+    margin: 4px;
+    font-size: 0.9rem;
+  }
+  
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    height: 60vh;
+  }
+  
+  .hero h1 {
+    font-size: 2rem;
+  }
+  
+  .film-card {
+    margin-bottom: 1.5rem;
+  }
+  
+  #searchFilm {
+    padding: 0.6rem 1rem;
+  }
+}
+.film-card {
+  background: url('https://i.pinimg.com/originals/6a/40/47/6a40471947d5d2158e16ddfba5cb9341.jpg') no-repeat center center;
+  background-size: cover;
+  border-radius: 15px;
+  overflow: hidden;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.3s;
+}
+
+.film-card:hover {
+  transform: scale(1.05);
+}
+/* Promo Running Text - Modern Elegant */
+.promo-bar {
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--accent-peru), var(--primary-brown));
+  color: var(--light-wheat);
+  padding: 1rem 0;
+  border-top: 3px solid var(--gold-accent);
+  border-bottom: 3px solid var(--gold-accent);
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.promo-text {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-shadow: 0 0 8px #ffd700, 0 0 12px #ffcc00;
+  animation: scrollText 18s linear infinite;
+  padding-left: 100%;
+}
+
+/* Animasi teks promo jalan */
+@keyframes scrollText {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Toggle Switch Styles */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+  margin: 0 10px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  color: #ffffff;
+}
+
+body.dark-mode .navbar {
+  background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%) !important;
+  border-bottom: 3px solid #4a90e2;
+}
+
+body.dark-mode .navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+body.dark-mode .navbar-nav .nav-link:hover,
+body.dark-mode .navbar-nav .nav-link.active {
+  background: #4a90e2;
+  color: #ffffff !important;
+}
+
+body.dark-mode .hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), 
+              url("https://source.unsplash.com/1920x800/?cinema,theater") center/cover no-repeat;
+}
+
+body.dark-mode .film-card {
+  background: #2d2d2d;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .film-card .card-body {
+  background: linear-gradient(135deg, #3d3d3d 0%, #2d2d2d 100%);
+  border-top: 2px solid #4a90e2;
+  color: #ffffff;
+}
+
+body.dark-mode .film-card .card-title {
+  color: #ffffff;
+}
+
+body.dark-mode .film-card.upcoming .card-body {
+  background: linear-gradient(135deg, #3d3d3d 0%, #2d2d2d 100%);
+}
+
+body.dark-mode .film-card.upcoming .badge {
+  background: #4a90e2;
+}
+
+body.dark-mode .modal-content {
+  background: #2d2d2d;
+  color: #ffffff;
+}
+
+body.dark-mode .modal-header {
+  background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+  border-bottom: 2px solid #4a90e2;
+}
+
+body.dark-mode .form-select,
+body.dark-mode #searchFilm {
+  background: #3d3d3d;
+  color: #ffffff;
+  border-color: #4a90e2;
+}
+
+body.dark-mode footer {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2c2c2c 100%);
+  border-top: 3px solid #4a90e2;
+}
+
+body.dark-mode .seat {
+  background: #4a90e2;
+  color: #ffffff;
+}
+
+body.dark-mode .seat.selected {
+  background: #ffd700 !important;
+  color: #000000;
+  border-color: #000000;
+}
+
+body.dark-mode .seat.occupied {
+  background: #a52a2a !important;
+  color: #ffffff;
+}
+
+/* Switch position adjustment for navbar */
+.navbar-nav .nav-item .switch {
+  margin-top: 8px;
+}
+

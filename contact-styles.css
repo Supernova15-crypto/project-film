@@ -1,0 +1,144 @@
+/* Additional Styles for Contact Page */
+/* Contact Hero Section */
+.hero-contact {
+  height: 50vh;
+  background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(101, 67, 33, 0.9)), 
+              url("https://source.unsplash.com/1920x600/?contact,help") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-contact .container {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.hero-contact h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  font-family: 'Montserrat', sans-serif;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+  margin-bottom: 1rem;
+  color: var(--light-wheat);
+}
+
+.hero-contact p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  font-family: 'Poppins', sans-serif;
+  color: var(--light-wheat);
+  margin-bottom: 2rem;
+}
+
+/* Contact Form Styles */
+.contact-input {
+  border: 2px solid var(--secondary-tan);
+  border-radius: 10px;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  transition: all 0.3s ease;
+}
+
+.contact-input:focus {
+  border-color: var(--gold-accent);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+  outline: none;
+}
+
+.btn-contact {
+  background: linear-gradient(135deg, var(--primary-brown) 0%, var(--accent-peru) 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+  background: linear-gradient(135deg, var(--accent-peru) 0%, var(--primary-brown) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+}
+
+/* Contact Info Styles */
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  font-size: 1.2rem;
+}
+
+.bg-accent { background-color: var(--accent-peru); }
+.bg-gold { background-color: var(--gold-accent); }
+
+.contact-info-item {
+  padding: 1rem;
+  border-radius: 10px;
+  background: rgba(245, 222, 179, 0.3);
+  transition: all 0.3s ease;
+}
+
+.contact-info-item:hover {
+  background: rgba(245, 222, 179, 0.5);
+  transform: translateX(5px);
+}
+
+/* Map Container */
+.map-container {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* FAQ Accordion */
+.accordion-button {
+  background: linear-gradient(135deg, var(--light-wheat) 0%, white 100%);
+  border: 2px solid var(--secondary-tan);
+  border-radius: 10px !important;
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(135deg, var(--gold-accent) 0%, #FFD700 100%);
+  color: var(--dark-brown);
+  border-color: var(--dark-brown);
+}
+
+.accordion-body {
+  background: rgba(245, 222, 179, 0.2);
+  border: 2px solid var(--secondary-tan);
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Responsive Design for Contact Page */
+@media (max-width: 768px) {
+  .hero-contact h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-contact p {
+    font-size: 1.1rem;
+  }
+  
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-contact {
+    height: 40vh;
+  }
+  
+  .hero-contact h1 {
+    font-size: 2rem;
+  }
+  
+  .contact-info-item {
+    padding: 0.8rem;
+  }
+}
